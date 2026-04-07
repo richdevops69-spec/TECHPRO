@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carrito</title>
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/main.js"></script>
+</head>
+<body onload="cargarCarrito()">
+
+<header>
+    <h1>TECHPRO</h1>
+    
+    <div class="menu-toggle" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carrito.html">Carrito</a>
+    </nav>
+</header>
+
+<section style="padding:40px; text-align:center; min-height: 60vh;">
+    <h2 style="color: #00c3ff; margin-bottom: 30px;">🛒 Mi Carrito de Compras</h2>
+    
+    <div id="carrito" style="max-width: 800px; margin: 0 auto; background: #111827; padding: 20px; border-radius: 15px; border: 1px solid #374151;">
+        </div>
+
+    <div style="margin-top: 40px; display: flex; gap: 20px; justify-content: center;">
+        <button onclick="window.location.href='productos.html'" style="padding: 12px 24px; cursor: pointer; border-radius: 8px; border: 1px solid #00c3ff; background: transparent; color: white;">
+            ⬅ Seguir comprando
+        </button>
+
+        <button onclick="vaciarCarrito()" style="padding: 12px 24px; cursor: pointer; border-radius: 8px; border: none; background: #ef4444; color: white;">
+            🗑 Vaciar Carrito
+        </button>
+    </div>
+</section>
+
+<footer class="footer-techpro">
+
+<div class="footer-content">
+
+<p class="footer-contact">
+Contacto:
+<a href="mailto:rich.devops69@gmail.com">
+rich.devops69@gmail.com
+</a>
+<span class="separator">|</span>
+<a href="https://wa.me/528113129130" target="_blank">
+8113129130
+</a>
+</p>
+
+<p class="footer-copy">
+© 2026 TECHPRO. Todos los derechos reservados.
+</p>
+
+</div>
+
+</footer>
+
+    <script src="js/main.js"></script> 
+
+</body>
+</html>

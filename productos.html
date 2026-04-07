@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos - TECHPRO</title>
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/main.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>TECHPRO</h1>
+    
+    <div class="menu-toggle" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carrito.html">Carrito</a>
+    </nav>
+</header>
+
+<div class="filtro-categoria">
+
+<div class="buscador-texto" style="margin-bottom: 15px;">
+    <input type="text" id="inputBusqueda" onkeyup="buscarProducto()" placeholder="🔍 Buscar por nombre (ej. HP, Gamer)..." 
+    style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #00c3ff; background: #111827; color: white;">
+</div>
+
+
+<label>Buscar por categoría:</label>
+
+<select onchange="filtrarCategoria(this.value)">
+<option value="todos">Todos</option>
+<option value="laptop">Laptops</option>
+<option value="monitor">Monitores</option>
+<option value="pc">PC</option>
+<option value="accesorio">Accesorios</option>
+<option value="impresora">Impresoras</option>
+<option value="servidor">Servidores</option>
+
+
+</select>
+
+</div>
+
+<section class="productos-container">
+
+<div class="producto" data-categoria="servidor">
+        <img src="img/server-poweredge-r760.jpg">
+        <h3>Servidor PowerEdge R760</h3>
+        <p class="precio-texto">$142,999.00</p>
+        <button class="btn-producto" onclick="verDetalle('Servidor Power Edge R760', 142999, 'server-poweredge-r760.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="laptop">
+        <img src="img/laptop-asus.jpg">
+        <h3>Laptop Asus</h3>
+        <p class="precio-texto">$12,999.00</p>
+        <button class="btn-producto" onclick="verDetalle('Laptop Asus', 12999, 'laptop-asus.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="laptop">
+        <img src="img/laptop-hp.jpg">
+        <h3>Laptop HP</h3>
+        <p class="precio-texto">$14,500.00</p>
+        <button class="btn-producto" onclick="verDetalle('Laptop HP', 14500, 'laptop-hp.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="monitor">
+        <img src="img/monitor-25.jpg">
+        <h3>Monitor 25"</h3>
+        <p class="precio-texto">$3,499.00</p>
+        <button class="btn-producto" onclick="verDetalle('Monitor 25', 3499, 'monitor-25.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="monitor">
+        <img src="img/monitor-27.jpg">
+        <h3>Monitor 27"</h3>
+        <p class="precio-texto">$4,299.00</p>
+        <button class="btn-producto" onclick="verDetalle('Monitor 27', 4299, 'monitor-27.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="laptop">
+        <img src="img/alienware.jpg">
+        <h3>Laptop Alienware Gamer</h3>
+        <p class="precio-texto">$18,999.00</p>
+        <button class="btn-producto" onclick="verDetalle('Laptop Alienware', 18999, 'alienware.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="pc">
+        <img src="img/pc-oficina.jpg">
+        <h3>PC Oficina</h3>
+        <p class="precio-texto">$10,999.00</p>
+        <button class="btn-producto" onclick="verDetalle('PC Oficina', 10999, 'pc-oficina.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="accesorio">
+        <img src="img/teclado-rgb.jpg">
+        <h3>Teclado RGB</h3>
+        <p class="precio-texto">$899.00</p>
+        <button class="btn-producto" onclick="verDetalle('Teclado RGB', 899, 'teclado-rgb.jpg')">Detalle</button>
+    </div>
+
+    <div class="producto" data-categoria="accesorio">
+        <img src="img/mouse-gamer.jpg">
+        <h3>Mouse Gamer</h3>
+        <p class="precio-texto">$599.00</p>
+        <button class="btn-producto" onclick="verDetalle('Mouse Gamer', 599, 'mouse-gamer.jpg')">Detalle</button>
+    </div>
+
+<div class="producto" data-categoria="accesorio">
+        <img src="img/bocina-jbl.jpg">
+        <h3>Bocinas JBL</h3>
+        <p class="precio-texto">$999.00</p>
+        <button class="btn-producto" onclick="verDetalle('Bocinas JBL', 999, 'bocina-jbl.jpg')">Detalle</button>
+    </div>
+
+<div class="producto" data-categoria="impresora">
+        <img src="img/hp-smart-tank-585.jpg">
+        <h3>HP Smart Tank 585</h3>
+        <p class="precio-texto">$7999.00</p>
+        <button class="btn-producto" onclick="verDetalle('HP Smart Tank 585', 7999, 'hp-smart-tank-585.jpg')">Detalle</button>
+    </div>
+
+</section>
+<footer class="footer-techpro">
+
+<div class="footer-content">
+
+<p class="footer-contact">
+Contacto:
+<a href="mailto:rich.devops69@gmail.com">
+rich.devops69@gmail.com
+</a>
+<span class="separator">|</span>
+<a href="https://wa.me/528113129130" target="_blank">
+8113129130
+</a>
+</p>
+
+<p class="footer-copy">
+© 2026 TECHPRO. Todos los derechos reservados.
+</p>
+
+</div>
+
+</footer>
+
+    <script src="js/main.js"></script> 
+
+</body>
+</html>

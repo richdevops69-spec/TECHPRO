@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - TECHPRO</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>TECHPRO</h1>
+    
+    <div class="menu-toggle" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carrito.html">Carrito</a>
+    </nav>
+</header>
+
+<section class="contacto-container">
+
+    <div class="formulario">
+        <h2>Contáctanos</h2>
+
+        <form action="https://formspree.io/f/rich.devops69@gmail.com" method="POST">
+            <input type="hidden" name="_language" value="es">
+
+            <label>Nombre Completo:</label>
+            <input type="text" name="nombre" placeholder="Ej. Juan Pérez" required>
+
+            <label>Tu correo:</label>
+            <input type="email" name="email" placeholder="Ej. contacto@gmail.com" required>
+            
+            <label>Asunto:</label>
+            <select name="asunto" style="width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 8px; border: 1px solid #00c3ff; background: #1f2937; color: white;">
+                <option value="cotizacion">Cotización de equipo</option>
+                <option value="soporte">Soporte técnico</option>
+                <option value="otro">Otro motivo</option>
+            </select>
+
+            <label>Mensaje:</label>
+            <textarea name="mensaje" rows="5" placeholder="Escribe tu duda aquí..." required></textarea>
+
+            <button type="submit" style="width: 100%; margin-top: 10px;">Enviar Formulario</button>
+        </form>
+    </div>
+
+    <div class="mapa">
+        <h2>Ubicación</h2>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.632124504149!2d-100.312!3d25.686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDQxJzA5LjYiTiAxMDDCsDE4JzQzLjIiVw!5e0!3m2!1ses!2smx!4v1711500000000!5m2!1ses!2smx"
+            width="100%"
+            height="350"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+</section>
+
+<footer class="footer-techpro">
+    <div class="footer-content">
+        <a href="https://wa.me/528113129130" target="_blank">📱 8113129130</a>
+        <a href="mailto:rich.devops69@gmail.com">✉ rich.devops69@gmail.com</a>
+        <p>© 2026 TECHPRO | Tecnología Profesional</p>
+    </div>
+</footer>
+
+    <script src="js/main.js"></script> 
+
+</body>
+</html>
